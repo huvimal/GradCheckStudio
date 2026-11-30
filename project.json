@@ -1,0 +1,13 @@
+{
+  "number": 59,
+  "name": "GradCheckStudio",
+  "short": "Analytic gradient auditing",
+  "summary": "Compare hand-derived two-layer gradients with central differences and detect an injected sign bug.",
+  "scope": "Small tanh-network finite-difference audit in float64. Not proof of correctness for arbitrary autodiff graphs or nondifferentiable operations.",
+  "skills": [
+    "Python",
+    "Machine Learning",
+    "Data Processing",
+    "Software Testing"
+  ]
+}

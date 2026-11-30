@@ -1,0 +1,38 @@
+{
+  "project": "GradCheckStudio",
+  "number": 59,
+  "status": "local_run_passed",
+  "timestamp_utc": "2026-11-30T09:01:03Z",
+  "duration_seconds": 0.14477229118347168,
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "dependencies": {
+    "numpy": "2.4.6",
+    "Pillow": "13.0.0",
+    "torch": "2.10.0+cpu",
+    "transformers": "4.57.6",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "mcp": "2.3.0"
+  },
+  "source_sha256": {
+    "common.py": "f195b9f74b106fc8deb5aa2d5f220ffc308c53f4491f5b698328a393827f0702",
+    "experiment.py": "eb39af13729c2bf41f15b016f8110bc890b6618ea4b33a301a8c12b09fba11c9",
+    "project.json": "d4ef2573f9826a6c91e4aa8c95eb9719068f8f38072393cf954ac51dfeb4ce59",
+    "requirements.txt": "33eb232b2ead4ffff0e3b1256e457b26477d2ea6eded746b44a2bbcb53463814",
+    "run.py": "87dce0e01f672499c6cf59c0de271ece93cb7a6f260c8d68ef9b6aa5a8698110"
+  },
+  "result": {
+    "max_gradient_error": 4.901100358889465e-12,
+    "injected_sign_bug_error": 0.006206720370592921,
+    "loss_before": 0.6845830523979953,
+    "loss_after_step": 0.6844088604200906,
+    "checks": [
+      "Analytic two-layer gradient matches central differences",
+      "Injected gradient sign error detected"
+    ],
+    "scope": "Small tanh-network finite-difference audit in float64. Not proof of correctness for arbitrary autodiff graphs or nondifferentiable operations."
+  },
+  "models_used": [],
+  "publication_note": "Local fixture checks passed, not independent validation or user approval. Review this run before publishing."
+}
